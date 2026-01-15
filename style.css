@@ -1,0 +1,167 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+#homepage
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#backimg
+{
+    height: 730px;
+    width: 380px;
+    background-image: url(https://assets.ccbp.in/frontend/static-website/yoga-bg.png);
+    background-size: cover;
+}
+
+#text
+{
+    margin-top: 60px;
+    text-align: center;
+    color: blue;
+}
+
+#girl
+{
+    height: 274px;
+    width: 288px;
+    margin-top: 170px;
+    margin-left: 52px;
+}
+
+#text2
+{
+    margin-bottom: 60px;
+    text-align: center; 
+    color: blue;
+}
+
+#btn
+{
+   height: 40px;
+   width: 90px;
+   margin-left: 140px;
+   text-align: center;
+    color: rgb(245, 215, 169);
+   background-color: blue;
+}
+
+#page
+{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+#yoga
+{
+    height: 960px;
+    width: 380px;
+    background-color: rgb(252, 224, 183); 
+    background-size: cover;
+}
+
+#gimg
+{
+    height: 240px;
+    width: 288px;
+    margin-top: 20px;
+    margin-left: 52px;
+}
+
+#text3
+{
+    margin-bottom: 60px;
+    text-align: center; 
+    color: blue;
+}
+
+#para
+{
+   height: 120px;
+   width: 90%;
+   display: flex;
+   justify-content: center;
+   background-color:rgb(250, 189, 96) ;
+   border-radius: 5px;
+   margin-left: 20px;
+   align-items: center;
+   gap: 10px;
+}
+
+#img1
+{
+    height: 110px;
+    width: 150px;
+}
+
+#para2
+{
+    height: 120px;
+    width: 90%;
+   display: flex;
+   justify-content: center;
+   background-color:rgb(250, 189, 96) ;
+   border-radius: 5px;
+   margin-left: 20px;
+   align-items: center;
+}
+
+#img2
+{
+    height: 110px;
+    width: 150px;
+    
+}
+
+#para3
+{
+    height: 120px;
+    width: 90%;
+   display: flex;
+   justify-content: center;
+   background-color:rgb(250, 189, 96) ;
+   border-radius: 5px;
+   margin-left: 20px;
+   align-items: center;
+}
+
+#img3
+{
+    height: 110px;
+    width: 150px;
+}
+
+#para4
+{
+    height: 120px;
+    width: 90%;
+   display: flex;
+   justify-content: center;
+   background-color:rgb(250, 189, 96) ;
+   border-radius: 5px;
+   margin-left: 20px;
+   align-items: center;
+}
+
+#img4
+{
+    height: 110px;
+    width: 150px;
+    
+}
+
+#btn2
+{
+   height: 40px;
+   width: 90px;
+   margin-left: 140px;
+   text-align: center;
+   color: rgb(245, 215, 169);
+   background-color: blue;
+}
